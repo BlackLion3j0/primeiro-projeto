@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+ 
+
+:root{
+    --cor-primaria: #FFEAD8;
+    --cor-secundaria: #3C0753;
+    --cor-terciaria:  #720455;
+    --botao-: #910A67;
+    --fonty-primaria: "Krona One", sans-serif;
+    --fonty-:"montserrat", sans-serif; 
+
+
+
+}
+ 
+ *{
+    margin: 0;
+    padding: 0;
+
+
+}
+
+
+body{
+    /* height: 100vh; */
+    box-sizing: border-box;
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria)
+}
+.PT1 {
+    padding: 5% 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+
+}
+
+.PT2 { width: 50%;
+    
+
+}
+.PT3 { font-size: 2.25rem;
+    font-family: var(--fonty-primaria);
+
+}
+
+.PT4 { 
+    color: var(--cor-terciaria);
+}
+.PT5 { font-size: 1.5rem ;
+    font-family: "Montserrat", sans-serif;
+      text-align: center;
+
+}
+.PT6 { 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+
+}
+.PT7{ font-family: var(--fonty-primaria);
+    font-weight: 400;
+    font-size: 1.5rem;
+
+
+}
+.PT8 { 
+border: 6px groove var(--cor-secundaria);
+width: 40%;
+text-align: center;
+border-radius: 50px;
+font-size: 1.5rem;padding: 1.3rem 0;
+text-decoration: none;
+color: var(--cor-secundaria);
+font-family: var(--fonty-)
+
+}
+.PT8:hover {
+    background-color: var(--botao-);
+}
+
+
+.PT9 {
+    width: 25%;
+    border-radius: 16px;
+    border: 6px groove var(--cor-secundaria);
+}
+.IMG{ 
+    width: 30px;
+     gap: 100px;
+}
+
+.cabecalho{
+    padding: 1% 0% 0% 15%;
+
+
+
+}
+.cabecalho-menu{
+    display:flex;
+    gap: 80px;
+
+}
+
+.cabecalho-menu-link{
+    font-size: var(--fonty-);
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: var(--cor-secundaria);
+    text-decoration: none;
+
+
+}
+.rodape { 
+    padding: 24px;
+    color:var(--cor-terciaria);
+    background-color: var(--cor-secundaria);
+    text-align: center;
+   font-family: var(--fonty-primaria);
+   font-weight: 500;
+}
+@media (max-width: 1200px){ 
+    .cabecalho{
+        padding: 10%;
+        
+    }
+    .cabecalho-menu{
+        justify-content: center;
+
+    }
+    .PT1{ flex-direction: column-reverse;
+    padding: 5%;
+    }
+    .PT2{
+        width: auto;
+    }
+ 
+}
+
